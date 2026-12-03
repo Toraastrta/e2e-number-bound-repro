@@ -1,0 +1,13 @@
+{
+  "name": "e2e-number-bound-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "e2e run",
+    "jest": "node jest.mjs"
+  },
+  "devDependencies": {
+    "e2e": "0.26.1",
+    "expect": "30.5.2"
+  }
+}
